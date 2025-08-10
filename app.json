@@ -11,7 +11,7 @@
   ],
   "repository": "https://github.com/123-Dyno/publishing-strapiv4-heroku",
   "addons": [
-    "heroku-postgresql:mini",
+    "heroku-postgresql",
     "cloudinary",
     "d123:pigeon",
     "sentry",
